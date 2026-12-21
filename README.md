@@ -2,6 +2,8 @@
 
 AutoNexa is a WordPress and WooCommerce demonstration storefront for automotive accessories, car care and in-car technology. [Explore the storefront](https://autonexa.space/) · [Browse the catalogue](https://autonexa.space/shop/)
 
+![AutoNexa live homepage and categories](assets/portfolio/homepage.jpg)
+
 ## The problem
 
 An automotive catalogue needs to help visitors find the right category, assess the product listing and understand the next checkout step. This project tested that path without taking real orders or collecting payments.
@@ -21,6 +23,10 @@ The current pagination exposed 70 distinct product links, and eight sampled page
 ![Original AutoNexa gallery proof showing the five thumbnails and representative image disclosure](assets/autonexa-product-gallery.jpg)
 
 ![Original AutoNexa before-and-after visual record of a featured gallery image](assets/autonexa-gallery-before-after.jpg)
+
+## Storefront and implementation tour
+
+[Shop and category filters](assets/portfolio/shop.jpg) · [Product detail](assets/portfolio/product.jpg) · [Cart and demo checkout](assets/portfolio/checkout.jpg) · [WooCommerce catalogue](assets/portfolio/woocommerce.jpg) · [Yoast XML sitemap](assets/portfolio/sitemap.jpg). The cards contain genuine screenshots with privacy crops and separate editorial captions.
 
 ## Scope and privacy
 
