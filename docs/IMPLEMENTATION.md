@@ -1,4 +1,6 @@
-# AutoNexa technical case study
+# AutoNexa technical case study — historical demonstration checkpoint
+
+> **Historical record:** this document describes the pre-commercial demonstration storefront. For the December 26, 2026 commercial COD release and updated test scope, see the [current case study](../README.md).
 
 ## Site architecture
 A hosted WordPress storefront presents WooCommerce categories, archive and product templates, search, gallery thumbnails and cart. Shoppers can inspect the demonstration checkout but must not place real orders. The case study contains no WooCommerce export, credentials, private tracking configuration or payment data.
