@@ -1,37 +1,39 @@
-# AutoNexa | Automotive e-commerce case study
+# AutoNexa | Automotive E-commerce Case Study
 
-AutoNexa is a WordPress and WooCommerce demonstration storefront for automotive accessories, car care and in-car technology. [Explore the storefront](https://autonexa.space/) · [Browse the catalogue](https://autonexa.space/shop/)
+[Live storefront](https://autonexa.space/) · WordPress and WooCommerce · responsive commerce experience
 
-![AutoNexa live homepage and categories](assets/portfolio/homepage.jpg)
+![AutoNexa homepage, captured December 26, 2026](assets/portfolio/01-homepage.jpg)
 
-## The problem
+## Project overview
 
-An automotive catalogue needs to help visitors find the right category, assess the product listing and understand the next checkout step. This project tested that path without taking real orders or collecting payments.
+AutoNexa evolved from a demonstration storefront into a commercial Cash on Delivery (COD) store. The current release uses a custom WordPress theme, WooCommerce catalogue and checkout, a structured product taxonomy, search by product name or SKU, and an integrated customer-support experience.
 
-| Area | Implementation |
-|---|---|
-| Catalogue | 70 listed demo products. The main categories are Car Accessories, Car Care & Cleaning, and Smart Car Technology. |
-| Product pages | Multi-image galleries and descriptive image alt text. Where exact-item photography was unavailable, selected galleries used disclosed AI-generated representative images. |
-| Shopping flow | Product → cart → demo checkout, with safeguards against real order placement and payment. |
-| Discoverability | Product and category search metadata, sitemap, internal links, an editorial buying guide and Google Search Console and GA4 integration via Site Kit. |
-| Content planning | Keyword intent mapping and social content drafts. No paid or public campaign result is claimed. |
+## Technical implementation
 
-## Evidence
+- **Catalogue:** 70 published listings and 350 assigned product images at the verified release checkpoint; five image assignments per listing. Representative imagery and model limitations are disclosed where applicable.
+- **Shopping experience:** responsive home, shop, product pages, cart, customer accounts and secure order tracking.
+- **Commerce:** native WooCommerce classic checkout with COD, PKR pricing, coupon support, and configured Pakistan-wide shipping. The verified configuration offered Rs. 200 delivery below Rs. 5,000 and free delivery at or above that threshold after applied discounts.
+- **Inventory:** revised commercial checkout validation supports requested quantities within available inventory. Isolated native WooCommerce tests accepted quantities 1, 3 and 10, rejected quantity 11, and prevented overselling in a concurrent-order test. Live signed-out checkout totals and controls were checked without submitting a genuine order.
+- **Search and SEO:** taxonomy, descriptive product metadata, canonicals and XML sitemaps; Google Analytics and Search Console integration. Private analytics are not included.
+- **Accessibility and responsive QA:** native homepage Accessibility Checker scan recorded 100% passed tests, zero errors, contrast errors and warnings on December 26. Separate rendered desktop/mobile checks covered key commerce routes. These checks are not an assertion of full WCAG conformance.
+- **Support:** rule-based NexaDrive product and store-policy assistant plus WhatsApp support links.
 
-The current pagination exposed 70 distinct product links, and eight sampled pages exposed five gallery images each. The earlier 50-product gallery release separately verified 250 image assignments. These are catalogue and interface checks, not sales, conversion lift or observed ranking improvement.
+## Screenshots
 
-![Original AutoNexa gallery proof showing the five thumbnails and representative image disclosure](assets/autonexa-product-gallery.jpg)
+Captured from the actual storefront on December 26, 2026. Earlier-in-the-day product and shop captures show stock and styling at their respective times and are not a current stock guarantee.
 
-![Original AutoNexa before-and-after visual record of a featured gallery image](assets/autonexa-gallery-before-after.jpg)
+| View | Evidence |
+| --- | --- |
+| Shop and categories | ![Shop and product filters](assets/portfolio/02-shop.jpg) |
+| Product detail | ![Product detail and gallery](assets/portfolio/03-product.jpg) |
+| Mobile cart | ![Mobile cart and estimated delivery](assets/portfolio/04-mobile-cart.jpg) |
+| Native COD checkout | ![Ten-unit example with coupon and free delivery, no order submitted](assets/portfolio/05-cod-checkout.jpg) |
+| Secure order tracking | ![Blank order tracking form](assets/portfolio/06-order-tracking.jpg) |
 
-## Storefront and implementation tour
+Earlier implementation evidence: [cropped WooCommerce catalogue](assets/portfolio/07-historical-admin-catalogue.jpg) and [Yoast sitemap](assets/portfolio/08-historical-seo-sitemap.jpg). These captures document the earlier demonstration stage, not current stock or commercial sales. A sitemap is not evidence of search indexing, rankings or traffic.
 
-[Shop and category filters](assets/portfolio/shop.jpg) · [Product detail](assets/portfolio/product.jpg) · [Cart and demo checkout](assets/portfolio/checkout.jpg) · [WooCommerce catalogue](assets/portfolio/woocommerce.jpg) · [Yoast XML sitemap](assets/portfolio/sitemap.jpg). The cards contain genuine screenshots with privacy crops and separate editorial captions.
+## Scope and limitations
 
-## Scope and privacy
+This repository is a technical case study, not a deployable copy of the live platform. Private source configuration, customer data, credentials, analytics and third-party assets are excluded. Product availability, prices and policies can change. No revenue, traffic or conversion claims are made. Genuine captured screenshots are retained; product visual disclosures remain on the site.
 
-This case study does not include a WordPress backup, theme or plugin configuration, customer records, analytics identifiers, traffic totals or university materials. Representative imagery is illustrative, not manufacturer photography, specification evidence or a vehicle-fit guarantee.
-
-See [implementation and public SEO checks](docs/IMPLEMENTATION.md) for the sitemap, example title/canonical checks, and demonstration scope.
-
-AI assistance was used for representative imagery and documentation.
+The work was developed with AI assistance. Any collaborative contributions are acknowledged without disclosing personal academic information.
